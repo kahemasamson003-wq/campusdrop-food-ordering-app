@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wishlist — CampusDrop</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="wishlist.html">
+
+<nav class="nav" id="site-nav"></nav>
+
+<section class="section">
+  <div class="container">
+    <span class="eyebrow">Saved for later</span>
+    <h1 style="font-size:2.2rem;">Your Wishlist</h1>
+
+    <div class="ticket-grid" id="wishGrid" style="margin-top:24px;"></div>
+    <div class="empty-state hidden" id="wishEmpty">
+      <div class="glyph">♥</div>
+      <h3>Nothing saved yet</h3>
+      <p>Tap the heart on any dish to save it here.</p>
+      <a href="dishes.html" class="btn btn-primary">Browse Dishes</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/wishlist.js"></script>
+</body>
+</html>

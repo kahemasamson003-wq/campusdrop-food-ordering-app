@@ -1,0 +1,27 @@
+{
+  "name": "campusdrop",
+  "version": "1.0.0",
+  "description": "CampusDrop — a full-stack food ordering app with live kitchen-ticket order tracking.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node db/seed.js",
+    "test": "node scripts/smoke-test.js"
+  },
+  "keywords": ["food-delivery", "express", "sqlite", "full-stack"],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3"
+  }
+}

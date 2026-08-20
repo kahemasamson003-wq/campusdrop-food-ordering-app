@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Cart — CampusDrop</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cart.html">
+
+<nav class="nav" id="site-nav"></nav>
+
+<section class="section">
+  <div class="container">
+    <span class="eyebrow">Before checkout</span>
+    <h1 style="font-size:2.2rem;">Your Cart</h1>
+
+    <div class="grid-2" style="margin-top:24px;">
+      <div>
+        <div id="cartList"></div>
+        <div class="empty-state hidden" id="cartEmpty">
+          <div class="glyph">🛒</div>
+          <h3>Your cart is empty</h3>
+          <p>Add a few dishes and they'll show up here.</p>
+          <a href="dishes.html" class="btn btn-primary">Browse Dishes</a>
+        </div>
+      </div>
+
+      <div class="receipt hidden" id="cartSummary">
+        <h4 style="font-family:var(--font-display); margin-bottom:14px;">Order Summary</h4>
+        <div class="receipt-row"><span>Subtotal</span><span id="sumSubtotal">$0.00</span></div>
+        <div class="receipt-row"><span>Delivery</span><span id="sumDelivery">$0.00</span></div>
+        <div class="receipt-row"><span>Discount</span><span id="sumDiscount">$0.00</span></div>
+        <div class="receipt-row receipt-total"><span>Total</span><span id="sumTotal">$0.00</span></div>
+        <a href="checkout.html" class="btn btn-primary btn-block" style="margin-top:18px;">Proceed to Checkout</a>
+        <p style="font-size:0.75rem; margin-top:10px;">Free delivery on orders over $30 · 10% off over $50</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>

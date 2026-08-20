@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard — CampusDrop</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="admin.html">
+
+<nav class="nav" id="site-nav"></nav>
+
+<section class="section">
+  <div class="container">
+    <span class="eyebrow">Back of house</span>
+    <h1 style="font-size:2.2rem;">Admin Dashboard</h1>
+
+    <div class="stats-row" id="adminStats" style="margin-top:24px;">
+      <div class="skeleton" style="height:90px;"></div>
+      <div class="skeleton" style="height:90px;"></div>
+      <div class="skeleton" style="height:90px;"></div>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <h2>All Orders</h2>
+        <div id="allOrdersTable" style="overflow-x:auto;"></div>
+      </div>
+      <div>
+        <h2>Top Dishes</h2>
+        <div class="receipt" id="topDishesList"></div>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-top:48px;">
+      <div>
+        <h2>Menu</h2>
+        <div id="menuTable" style="overflow-x:auto;"></div>
+      </div>
+      <div>
+        <h2>Add a Dish</h2>
+        <form class="form-card" id="addDishForm" style="max-width:none;">
+          <div class="field">
+            <label for="newDishName">Name</label>
+            <input type="text" id="newDishName" name="name" required>
+          </div>
+          <div class="field">
+            <label for="newDishDesc">Description</label>
+            <textarea id="newDishDesc" name="description"></textarea>
+          </div>
+          <div class="field">
+            <label for="newDishCategory">Category</label>
+            <select id="newDishCategory" name="category_id"></select>
+          </div>
+          <div class="field">
+            <label for="newDishPrice">Price ($)</label>
+            <input type="number" id="newDishPrice" name="price" step="0.01" min="0" required>
+          </div>
+          <div class="field">
+            <label for="newDishEmoji">Emoji</label>
+            <input type="text" id="newDishEmoji" name="emoji" placeholder="🍽️" maxlength="4">
+          </div>
+          <div class="field" style="display:flex; align-items:center; gap:8px;">
+            <input type="checkbox" id="newDishVeg" name="is_veg" style="width:auto;" checked>
+            <label for="newDishVeg" style="margin:0;">Vegetarian</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Add Dish</button>
+        </form>
+      </div>
+    </div>
+
+    <h2 style="margin-top:48px;">Recent Orders</h2>
+    <div id="recentOrdersTable" style="overflow-x:auto;"></div>
+  </div>
+</section>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

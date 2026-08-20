@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — CampusDrop</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact.html">
+
+<nav class="nav" id="site-nav"></nav>
+
+<section class="section">
+  <div class="container grid-2">
+    <div>
+      <span class="eyebrow">Reach the kitchen</span>
+      <h1 style="font-size:2.2rem;">Contact Us</h1>
+      <p>Questions about an order, a partnership, or just want to say hi? Send a note — we read every one.</p>
+
+      <div style="display:grid; gap:16px; margin-top:28px;">
+        <div class="ticket" style="flex-direction:row; align-items:center; gap:16px; padding:18px;">
+          <div class="ticket-emoji" style="margin:0;">✉️</div>
+          <div><h4 style="margin-bottom:2px;">Email</h4><p style="margin:0; font-size:0.9rem;">hello@campusdrop.app</p></div>
+        </div>
+        <div class="ticket" style="flex-direction:row; align-items:center; gap:16px; padding:18px;">
+          <div class="ticket-emoji" style="margin:0;">📞</div>
+          <div><h4 style="margin-bottom:2px;">Phone</h4><p style="margin:0; font-size:0.9rem;">+1 (555) 010-2024</p></div>
+        </div>
+        <div class="ticket" style="flex-direction:row; align-items:center; gap:16px; padding:18px;">
+          <div class="ticket-emoji" style="margin:0;">🕒</div>
+          <div><h4 style="margin-bottom:2px;">Kitchen hours</h4><p style="margin:0; font-size:0.9rem;">10:00 AM – 11:00 PM daily</p></div>
+        </div>
+      </div>
+    </div>
+
+    <form class="form-card" id="contactForm" style="max-width:none;" onsubmit="event.preventDefault(); showToast('Message sent — we\'ll be in touch soon.'); this.reset();">
+      <div class="field">
+        <label for="cname">Name</label>
+        <input type="text" id="cname" name="name" required>
+      </div>
+      <div class="field">
+        <label for="cemail">Email</label>
+        <input type="email" id="cemail" name="email" required>
+      </div>
+      <div class="field">
+        <label for="csubject">Subject</label>
+        <input type="text" id="csubject" name="subject">
+      </div>
+      <div class="field">
+        <label for="cmessage">Message</label>
+        <textarea id="cmessage" name="message" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+</body>
+</html>
