@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CampusDrop — Order Food, Track it Live</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index.html">
+
+<nav class="nav" id="site-nav"></nav>
+
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">● Kitchen open now</span>
+      <h1>Order in.<br><em>Track every step,</em><br>till it's on your table.</h1>
+      <p style="font-size:1.05rem; max-width:460px;">CampusDrop plates up a rotating menu of comfort food and puts a live kitchen ticket in your pocket — from wok to doorstep.</p>
+      <div class="hero-actions">
+        <a href="dishes.html" class="btn btn-primary">Order Now</a>
+        <a href="about.html" class="btn btn-outline">How it works</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><span class="num">4.8★</span><span class="label">Avg. rating</span></div>
+        <div class="hero-stat"><span class="num">28 min</span><span class="label">Avg. delivery</span></div>
+        <div class="hero-stat"><span class="num">7</span><span class="label">Kitchen categories</span></div>
+      </div>
+    </div>
+    <div class="hero-plate" aria-hidden="true">🍜</div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Today's ticket</span>
+        <h2>Our Specials</h2>
+      </div>
+      <a href="dishes.html" class="btn btn-ghost">View full menu →</a>
+    </div>
+    <div class="ticket-grid" id="specialsGrid">
+      <div class="skeleton" style="height:280px;"></div>
+      <div class="skeleton" style="height:280px;"></div>
+      <div class="skeleton" style="height:280px;"></div>
+      <div class="skeleton" style="height:280px;"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--paper); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="container grid-2">
+    <div>
+      <span class="eyebrow">Why CampusDrop</span>
+      <h2>Every order becomes a ticket you can watch.</h2>
+      <p>No guessing where your food is. Once you check out, we print a digital kitchen ticket that moves through <strong>Placed → Preparing → Out for Delivery → Delivered</strong> in real time on your Orders page.</p>
+    </div>
+    <div style="display:grid; gap:16px;">
+      <div class="ticket" style="flex-direction:row; align-items:center; gap:16px; padding:18px;">
+        <div class="ticket-emoji" style="margin:0;">🧾</div>
+        <div><h4 style="margin-bottom:2px;">Live order tracking</h4><p style="margin:0; font-size:0.88rem;">Watch your ticket move through the kitchen.</p></div>
+      </div>
+      <div class="ticket" style="flex-direction:row; align-items:center; gap:16px; padding:18px;">
+        <div class="ticket-emoji" style="margin:0;">💸</div>
+        <div><h4 style="margin-bottom:2px;">Free delivery over $30</h4><p style="margin:0; font-size:0.88rem;">And 10% off tickets over $50.</p></div>
+      </div>
+      <div class="ticket" style="flex-direction:row; align-items:center; gap:16px; padding:18px;">
+        <div class="ticket-emoji" style="margin:0;">❤️</div>
+        <div><h4 style="margin-bottom:2px;">Save your favorites</h4><p style="margin:0; font-size:0.88rem;">Wishlist dishes for your next craving.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
