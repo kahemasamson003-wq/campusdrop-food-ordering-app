@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dishes — CampusDrop</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dishes.html">
+
+<nav class="nav" id="site-nav"></nav>
+
+<header class="section" style="padding-bottom:0;">
+  <div class="container">
+    <span class="eyebrow">The Menu</span>
+    <h1 style="font-size:2.4rem;">What are you craving?</h1>
+    <input type="search" id="pageSearchInput" placeholder="Search dishes, e.g. biryani, burger..." style="width:100%; max-width:480px; padding:13px 18px; border-radius:999px; border:1.5px solid var(--line); font-family:inherit; margin-bottom:8px;">
+  </div>
+</header>
+
+<section class="section">
+  <div class="container dishes-layout">
+    <nav>
+      <h4 style="font-size:0.85rem; text-transform:uppercase; letter-spacing:0.05em; color:var(--ink-soft); margin-bottom:12px;">Categories</h4>
+      <ul class="category-list" id="categoryList" style="list-style:none; padding:0;"></ul>
+    </nav>
+    <div>
+      <h2 id="dishHeading" style="margin-bottom:20px;">All Dishes</h2>
+      <div class="ticket-grid" id="dishGrid"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/dishes.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout — CampusDrop</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="checkout.html">
+
+<nav class="nav" id="site-nav"></nav>
+
+<section class="section">
+  <div class="container">
+    <span class="eyebrow">Almost there</span>
+    <h1 style="font-size:2.2rem;">Checkout</h1>
+
+    <div class="grid-2" style="margin-top:24px;">
+      <form class="form-card" id="checkoutForm" style="max-width:none;">
+        <div class="alert alert-error hidden" id="checkoutError"></div>
+
+        <div class="field">
+          <label for="address">Delivery Address</label>
+          <textarea id="address" name="address" required placeholder="Street, city, unit / landmark"></textarea>
+        </div>
+
+        <div class="field">
+          <label for="payment_method">Payment Method</label>
+          <select id="payment_method" name="payment_method">
+            <option value="cash">Cash on Delivery</option>
+            <option value="card">Card on Delivery</option>
+            <option value="mobile_money">Mobile Money</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="notes">Notes for the kitchen (optional)</label>
+          <textarea id="notes" name="notes" placeholder="e.g. no onions, ring the bell twice"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Place Order</button>
+      </form>
+
+      <div class="receipt" id="checkoutSummary">
+        <div class="skeleton" style="height:180px;"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>
